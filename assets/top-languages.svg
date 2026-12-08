@@ -158,17 +158,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="99.02"
-          height="8"
-          fill="#555555"
-        />
-
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="99.02"
-          y="0"
-          width="96.95"
+          width="98.83"
           height="8"
           fill="#dea584"
         />
@@ -176,9 +166,19 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="195.97"
+          x="98.83"
           y="0"
-          width="57.1"
+          width="98.12"
+          height="8"
+          fill="#555555"
+        />
+
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="196.95"
+          y="0"
+          width="56.73"
           height="8"
           fill="#3572A5"
         />
@@ -186,9 +186,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="253.07"
+          x="253.67999999999998"
           y="0"
-          width="52.18"
+          width="51.71"
           height="8"
           fill="#f34b7d"
         />
@@ -196,9 +196,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="305.25"
+          x="305.39"
           y="0"
-          width="34.76"
+          width="34.62"
           height="8"
           fill="#3178c6"
         />
@@ -207,19 +207,19 @@
     <g transform="translate(0, 25)">
       <g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#555555" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        c
-      </text>
-      <text data-testid="lang-percent" x="340" y="10" class="lang-name" text-anchor="end">29.12%</text>
-    </g>
-  </g><g transform="translate(0, 20)">
-    <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#dea584" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         rust
       </text>
-      <text data-testid="lang-percent" x="340" y="10" class="lang-name" text-anchor="end">28.51%</text>
+      <text data-testid="lang-percent" x="340" y="10" class="lang-name" text-anchor="end">29.07%</text>
+    </g>
+  </g><g transform="translate(0, 20)">
+    <g class="stagger" style="animation-delay: 600ms">
+      <circle cx="5" cy="6" r="5" fill="#555555" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        c
+      </text>
+      <text data-testid="lang-percent" x="340" y="10" class="lang-name" text-anchor="end">28.86%</text>
     </g>
   </g><g transform="translate(0, 40)">
     <g class="stagger" style="animation-delay: 750ms">
@@ -227,7 +227,7 @@
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         python
       </text>
-      <text data-testid="lang-percent" x="340" y="10" class="lang-name" text-anchor="end">16.79%</text>
+      <text data-testid="lang-percent" x="340" y="10" class="lang-name" text-anchor="end">16.68%</text>
     </g>
   </g><g transform="translate(0, 60)">
     <g class="stagger" style="animation-delay: 900ms">
@@ -235,7 +235,7 @@
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         c++
       </text>
-      <text data-testid="lang-percent" x="340" y="10" class="lang-name" text-anchor="end">15.35%</text>
+      <text data-testid="lang-percent" x="340" y="10" class="lang-name" text-anchor="end">15.21%</text>
     </g>
   </g><g transform="translate(0, 80)">
     <g class="stagger" style="animation-delay: 1050ms">
@@ -243,7 +243,7 @@
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         typescript
       </text>
-      <text data-testid="lang-percent" x="340" y="10" class="lang-name" text-anchor="end">10.22%</text>
+      <text data-testid="lang-percent" x="340" y="10" class="lang-name" text-anchor="end">10.18%</text>
     </g>
   </g>
     </g>
