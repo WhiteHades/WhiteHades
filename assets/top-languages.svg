@@ -178,7 +178,7 @@
           data-testid="lang-progress"
           x="202.75"
           y="0"
-          width="52.79"
+          width="52.8"
           height="8"
           fill="#3572A5"
         />
@@ -186,7 +186,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="255.54"
+          x="255.55"
           y="0"
           width="48.1"
           height="8"
@@ -196,9 +196,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="303.64"
+          x="303.65000000000003"
           y="0"
-          width="36.36"
+          width="36.35"
           height="8"
           fill="#3178c6"
         />
@@ -243,7 +243,7 @@
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         typescript
       </text>
-      <text data-testid="lang-percent" x="340" y="10" class="lang-name" text-anchor="end">10.70%</text>
+      <text data-testid="lang-percent" x="340" y="10" class="lang-name" text-anchor="end">10.69%</text>
     </g>
   </g>
     </g>
